@@ -1,5 +1,0 @@
-pandas
-pyyaml
-
-[dev]
-pytest
