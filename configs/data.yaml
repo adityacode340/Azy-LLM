@@ -1,0 +1,13 @@
+
+data:
+  input_format: csv
+  encoding: utf-8
+  missing_values: true
+
+preprocessing:
+  remove_duplicates: true
+  handle_missing_values: true
+
+validation:
+  check_empty_data: true
+  check_duplicate_columns: true
